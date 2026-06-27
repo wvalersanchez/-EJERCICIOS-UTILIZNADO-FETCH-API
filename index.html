@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch API MVC - Ejercicios</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Fetch API con MVC</h1>
+        
+        <!-- Ejercicio 1: Listar usuarios -->
+        <section class="exercise" id="exercise1">
+            <h2>📋 Ejercicio 1: Listar Usuarios</h2>
+            <button id="btnListUsers" class="btn-primary">Cargar Usuarios</button>
+            <div id="loading1" class="loading" style="display:none;">Cargando usuarios...</div>
+            <div id="error1" class="error" style="display:none;"></div>
+            <div id="usersTableContainer">
+                <table id="usersTable" style="display:none;">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Email</th>
+                            <th>Ciudad</th>
+                        </tr>
+                    </thead>
+                    <tbody id="usersBody"></tbody>
+                </table>
+                <p id="noUsersMessage" style="display:none;">No hay usuarios para mostrar</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Ejercicio 2: Buscar usuario por ID -->
+        <section class="exercise" id="exercise2">
+            <h2>🔍 Ejercicio 2: Buscar Usuario por ID</h2>
+            <div class="search-container">
+                <input type="number" id="userIdInput" placeholder="Ingresa el ID del usuario (1-10)" min="1" max="10">
+                <button id="btnSearchUser" class="btn-success">Buscar</button>
+                <button id="btnClearSearch" class="btn-secondary">Limpiar</button>
+            </div>
+            <div id="loading2" class="loading" style="display:none;">Buscando usuario...</div>
+            <div id="error2" class="error" style="display:none;"></div>
+            <div id="userResult" class="user-card" style="display:none;">
+                <h3 id="userResultName"></h3>
+                <p><strong>ID:</strong> <span id="userResultId"></span></p>
+                <p><strong>Email:</strong> <span id="userResultEmail"></span></p>
+                <p><strong>Teléfono:</strong> <span id="userResultPhone"></span></p>
+                <p><strong>Ciudad:</strong> <span id="userResultCity"></span></p>
+                <p><strong>Empresa:</strong> <span id="userResultCompany"></span></p>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Ejercicio 3: Crear publicación -->
+        <section class="exercise" id="exercise3">
+            <h2>✏️ Ejercicio 3: Crear Publicación (POST)</h2>
+            <form id="postForm">
+                <div class="form-group">
+                    <label for="postTitle">Título:</label>
+                    <input type="text" id="postTitle" placeholder="Ingresa el título" required>
+                </div>
+                <div class="form-group">
+                    <label for="postBody">Contenido:</label>
+                    <textarea id="postBody" rows="4" placeholder="Ingresa el contenido de la publicación" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="postUserId">ID del Usuario:</label>
+                    <input type="number" id="postUserId" placeholder="ID del usuario (1-10)" min="1" max="10" required>
+                </div>
+                <button type="submit" class="btn-primary">Crear Publicación</button>
+            </form>
+            <div id="loading3" class="loading" style="display:none;">Creando publicación...</div>
+            <div id="error3" class="error" style="display:none;"></div>
+            <div id="postResult" class="post-result" style="display:none;">
+                <h3>✅ Publicación creada exitosamente</h3>
+                <div class="post-card">
+                    <p><strong>ID:</strong> <span id="postResultId"></span></p>
+                    <p><strong>Título:</strong> <span id="postResultTitle"></span></p>
+                    <p><strong>Contenido:</strong> <span id="postResultBody"></span></p>
+                    <p><strong>Usuario ID:</strong> <span id="postResultUserId"></span></p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

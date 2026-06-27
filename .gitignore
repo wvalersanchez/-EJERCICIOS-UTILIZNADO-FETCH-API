@@ -1,0 +1,34 @@
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignorar archivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignorar archivos de dependencias
+node_modules/
+package-lock.json
+
+# Ignorar archivos de caché
+.sass-cache/
+*.log
+*.tmp
+
+# Ignorar carpetas de build
+dist/
+build/
+
+# Ignorar archivos de entorno
+.env
+.env.local
+.env.*.local
+
+# Ignorar archivos de IDE
+.vscode/
+.idea/
+*.iml
